@@ -1,0 +1,11 @@
+name: cytoflow-notebook-050
+channels:
+  - cytoflow
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - cytoflow=1.2.3
+  - pip
+  - pip:
+      - -r requirements.txt

@@ -1,0 +1,37 @@
+{
+  "experiment_id": "Exp_20260327_1",
+  "color_count": 4,
+  "input_dimension": 3,
+  "fluorescence_channels": [
+    "FITC-A",
+    "APC-A750-A",
+    "PB450-A",
+    "ECD-A"
+  ],
+  "input_channels": [
+    "APC-A750-A",
+    "PB450-A",
+    "ECD-A"
+  ],
+  "response_channel": "FITC-A",
+  "binning_columns": [
+    "APC-A750-A_comp_logicle",
+    "PB450-A_comp_logicle",
+    "ECD-A_comp_logicle"
+  ],
+  "response_column": "FITC-A_comp_logicle",
+  "bin_id_column": "bin_3d",
+  "sample_plot": "three_dimensional_heatmap_panels",
+  "fold_change_plot": "three_dimensional_fold_change_heatmap_panels",
+  "cotransfection_enabled": false,
+  "statistics_mode": "paired_biological_replicate",
+  "event_counts_are_inferential_replicates": false,
+  "analysis_sample_count": 20,
+  "resolved_comparison_count": 9,
+  "unresolved_comparison_count": 0,
+  "approved_gate_set": null,
+  "legacy_gate_paths": [
+    "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/gating/gating_1_vertices.xlsx",
+    "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/gating/gating_2_vertices.xlsx"
+  ]
+}

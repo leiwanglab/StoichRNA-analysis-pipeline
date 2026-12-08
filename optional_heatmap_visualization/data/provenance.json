@@ -1,0 +1,71 @@
+{
+  "source": "cleaned_analysis/optional_heatmap_visualization/data/expression_sources/sample_response_summaries.parquet",
+  "source_sha256": "8a756355e853de1672b7f3b9e09d5390d37ed32abb3713d63aa3841c32377d6a",
+  "output": "data/nand_processed_responses.csv",
+  "output_sha256": "322a1576e5fbae765e0b455b2ab928bc04cd80b4f2a20b8aa73731924e909fc4",
+  "rows": 5078,
+  "experiment_id": "Exp_20260327_1",
+  "dataset_kind": "measured_expression_level",
+  "source_run": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis",
+  "source_files": [
+    {
+      "file": "data/expression_sources/sample_response_summaries.parquet",
+      "original_run_relative_path": "summaries/inference/sample_response_summaries.parquet",
+      "sha256": "8a756355e853de1672b7f3b9e09d5390d37ed32abb3713d63aa3841c32377d6a"
+    },
+    {
+      "file": "data/expression_sources/replicate_observations.parquet",
+      "original_run_relative_path": "summaries/inference/replicate_observations.parquet",
+      "sha256": "57e0405f800a71a4355c42c96fd82c0b247d33c14e7efdb31bedc508b861f4d5"
+    },
+    {
+      "file": "data/expression_sources/logicle_parameters.json",
+      "original_run_relative_path": "gating/logicle_parameters.json",
+      "sha256": "d230acdf31905f7f3fb704fd55b862d7ec6266ee090875b4ac9eb0bc48e280f9"
+    },
+    {
+      "file": "data/expression_sources/analysis_plan.json",
+      "original_run_relative_path": "analysis_plan.json",
+      "sha256": "f033a5ba2995276e03c6bc1df1329ba29d4a6fe54c67594a0cb3c808dbabf041"
+    },
+    {
+      "file": "data/expression_sources/binning.json",
+      "original_run_relative_path": "stage-artifacts/binning.json",
+      "sha256": "282e71a51adebb22e50206d1f906da0adec60f8fec8d4079985a22b8d6c9d65e"
+    }
+  ],
+  "processing": "Inverse saved FITC-A logicle bin means into linear intensity; copy saved eligible expression-level paired fold changes; reorder saved bins into PB450/APC/ECD display order. No event processing or ratio prediction.",
+  "source_input_channels": [
+    "APC-A750-A",
+    "PB450-A",
+    "ECD-A"
+  ],
+  "display_dimension_order": [
+    1,
+    0,
+    2
+  ],
+  "bin_order": [
+    "PB450-A expression level",
+    "APC-A750-A expression level",
+    "ECD-A expression level"
+  ],
+  "response_units": "FITC-A compensated instrument-relative intensity, inverse of saved logicle bin mean",
+  "biological_replicates": [
+    "1",
+    "2",
+    "3"
+  ],
+  "fold_change_direction": "NAND-D / paired condition (suppression); NAND-D / NAND-D is the reference baseline",
+  "linear_expression_edges": [
+    1000.0,
+    3162.2776601683795,
+    10000.0,
+    31622.776601683792,
+    100000.0,
+    316227.7660168379,
+    1000000.0,
+    3162277.6601683795,
+    10000000.0
+  ]
+}

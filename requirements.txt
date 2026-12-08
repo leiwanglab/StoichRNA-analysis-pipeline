@@ -1,0 +1,17 @@
+# Install third-party dependencies only; the Cytoflow API itself is embedded.
+fcsparser>=0.2.8
+matplotlib>=3.8
+numpy>=1.26
+odrpack>=0.5
+openpyxl>=3.1
+pandas>=2.1
+pyarrow>=15
+plotly>=5.18
+PyYAML>=6.0
+scipy>=1.11
+scikit-learn>=1.3
+seaborn>=0.13
+statsmodels>=0.14
+xlsxwriter>=3.1
+jupyterlab>=4
+ipykernel>=6

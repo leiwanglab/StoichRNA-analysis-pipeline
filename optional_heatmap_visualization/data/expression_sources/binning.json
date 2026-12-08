@@ -1,0 +1,473 @@
+{
+  "completed_at_utc": "2026-09-27T20:55:15.389828+00:00",
+  "error": null,
+  "inputs": {
+    "sample_ids": [
+      "exp_20260327_1__nand_a1",
+      "exp_20260327_1__nand_a2",
+      "exp_20260327_1__nand_a3",
+      "exp_20260327_1__nand_b1",
+      "exp_20260327_1__nand_b2",
+      "exp_20260327_1__nand_b3",
+      "exp_20260327_1__nand_c1",
+      "exp_20260327_1__nand_c2",
+      "exp_20260327_1__nand_c3",
+      "exp_20260327_1__nand_d1",
+      "exp_20260327_1__nand_d2",
+      "exp_20260327_1__nand_d3",
+      "exp_20260327_1__ntf",
+      "exp_20260327_1__tube2",
+      "exp_20260327_1__tube3",
+      "exp_20260327_1__tube4",
+      "exp_20260327_1__tube5",
+      "exp_20260327_1__tube6",
+      "exp_20260327_1__tube7",
+      "exp_20260327_1__tube8"
+    ]
+  },
+  "outputs": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__nand_a1.parquet",
+      "sha256": "5fa8eba7bb143cc06ecf96b3fc767c6f146251e6baf801248d29fad47d961f67",
+      "size_bytes": 23330751
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__nand_a1.parquet",
+      "sha256": "1433f310036732ca200dbeff4f7cb4a729f11138203612bc65aa820b6e1f03b9",
+      "size_bytes": 12950
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/NAND-A1.png",
+      "sha256": "09f06adbf51f63fd1602e4dabb364065176f2816859711c16d1736e2b9baa4b8",
+      "size_bytes": 96944
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__nand_a2.parquet",
+      "sha256": "a4fb86b5be8c0e1648649514510b24c6da63738e8cf66b94f2ef775b21eb7e64",
+      "size_bytes": 22254747
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__nand_a2.parquet",
+      "sha256": "1245d12f78d50447395f529bd4a4ac8484852e02ab3d5e10148b95180f73e9ce",
+      "size_bytes": 12811
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/NAND-A2.png",
+      "sha256": "ea5b816e93ccb7b3589dbbaec2db6f5aa239e0ddf88018c5749d715616166ae3",
+      "size_bytes": 97655
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__nand_a3.parquet",
+      "sha256": "524b16eca6dd7da1f7ad0a7928920f8f7219b0b3279eb7022e6d08378f1114cd",
+      "size_bytes": 22371020
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__nand_a3.parquet",
+      "sha256": "56e3921d8e1d4b747cdacb51de84a66e50cbad54e61e0c618e9af8f343ab960f",
+      "size_bytes": 12418
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/NAND-A3.png",
+      "sha256": "2115feb2af4e04c4984abd64b264f220bd5182e93f2911e7ea7dce3374a2441c",
+      "size_bytes": 95711
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__nand_b1.parquet",
+      "sha256": "95a02aefa27389454f474a2dff646c59a997237b0e10b0159ff0e970d8817b9e",
+      "size_bytes": 22320145
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__nand_b1.parquet",
+      "sha256": "dc114f2f2a417cb0db3436c602a8c7cd9b9f8cbf3526754371a279a0b9540891",
+      "size_bytes": 12702
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/NAND-B1.png",
+      "sha256": "3fd3b85ddab0714fe426899fa2a8ec966e6dabb951549a3e65d4ddee90a06a6c",
+      "size_bytes": 96032
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__nand_b2.parquet",
+      "sha256": "6a6d90fda8b9ef32943d641218cf8b4ff370a3344deefba3144d6c5f590650ef",
+      "size_bytes": 21160324
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__nand_b2.parquet",
+      "sha256": "935d18064bdf7f88c6c45ad0210aa08724fa22b9230ebe910205dcea82004880",
+      "size_bytes": 12642
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/NAND-B2.png",
+      "sha256": "f678680309a8bfbb23cf67e4874d53c5899c6e007d3f2d2dd291fb75d9eb4d0b",
+      "size_bytes": 96398
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__nand_b3.parquet",
+      "sha256": "ba8c9509027fad811f10f3384a63785f3a2e550a009cc3867aec5c305a4c69ba",
+      "size_bytes": 20695413
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__nand_b3.parquet",
+      "sha256": "3c87db76d35642ef5c110f3837af51114b8d938a3729c1abd555b90218d0090f",
+      "size_bytes": 12476
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/NAND-B3.png",
+      "sha256": "78355ee5e1333735503d8814d1fb643fad2956a022d98e17d5239690e9ba7c72",
+      "size_bytes": 97297
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__nand_c1.parquet",
+      "sha256": "cb5e275ff8c6a7aeaeca254f098127bfc80a89d93eb9fdb2fb5bc40e7d519c4c",
+      "size_bytes": 25242446
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__nand_c1.parquet",
+      "sha256": "4023dfebcc39f19e631d4e584371b234f38b37aa406a2df26152786c7bfc6b11",
+      "size_bytes": 12755
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/NAND-C1.png",
+      "sha256": "0dfdfb6a0f7b4750a327b7af7ca0388514adece8c7f4874798d0de56e4c498de",
+      "size_bytes": 94623
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__nand_c2.parquet",
+      "sha256": "64dc6382b2c5e825888f631ba309d58ef491c0c72b0c8578b012828babdeea80",
+      "size_bytes": 25813693
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__nand_c2.parquet",
+      "sha256": "afde0852ae550c585b29197f5f42f04f7300ccf9de2cf5dbe6097fbac4041789",
+      "size_bytes": 12332
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/NAND-C2.png",
+      "sha256": "7cd1d870912572d4c6513547cd3603eea2a6c27445283c4e6481ac78edf7ffe2",
+      "size_bytes": 94893
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__nand_c3.parquet",
+      "sha256": "14c9f2aabe9ad9cd458244b9f016dc4189e600a634c6580e1fa151b22548fa7f",
+      "size_bytes": 24781870
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__nand_c3.parquet",
+      "sha256": "aadb2c4b5136a58d6447fa6ac6e79db20b681f83a770b2c6d43962c2719922d0",
+      "size_bytes": 12424
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/NAND-C3.png",
+      "sha256": "781a4a38781cbb34089fcea62ddb3a043ad75b041ddfedca392f88358198e1f0",
+      "size_bytes": 95317
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__nand_d1.parquet",
+      "sha256": "efd40acc730c36a7d5e18a2b77974adfb8d1084df23a3dc586d2d5e93af4f601",
+      "size_bytes": 24005806
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__nand_d1.parquet",
+      "sha256": "16e4fbd09a81deaef246fe1c252f9016f80de9a65c1fe421b8ac4285a0e4b12f",
+      "size_bytes": 12646
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/NAND-D1.png",
+      "sha256": "c5f6749d9b3e1a19dc03a810abf4bb8e7603c7098816be0241c45661ca6e92d4",
+      "size_bytes": 93966
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__nand_d2.parquet",
+      "sha256": "c87de4fd42221d8f4fd106bbdb39cd338890c6027c59900580a47692b0e81f9b",
+      "size_bytes": 23617160
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__nand_d2.parquet",
+      "sha256": "b3b3a4c4d8a817888aaca7ee672acb444ed4356cb3451b2e3ae4911ce3507e7c",
+      "size_bytes": 12469
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/NAND-D2.png",
+      "sha256": "8d6f73fe85e05c52ab8b8e5e69eeefdb1e453961fdbdc25f4943c0e755fbac40",
+      "size_bytes": 94938
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__nand_d3.parquet",
+      "sha256": "324070ec82b568c8c4f34dad7abc3ba369424f2b31df530a3d2b301557292101",
+      "size_bytes": 23760216
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__nand_d3.parquet",
+      "sha256": "16a18f0780b2e0952d1717e9f929e2346fbbb0f4e6d9058421ff89b64c5ea2a8",
+      "size_bytes": 11945
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/NAND-D3.png",
+      "sha256": "c1f813f28af9fe33d1decfd47495377b566c5369ea8be124dd8f3eda285d69bc",
+      "size_bytes": 93224
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__ntf.parquet",
+      "sha256": "8a3ca1be0fe3701f369ea4837fab42571ad00eecfba2e13dccfd874cd65efc5f",
+      "size_bytes": 758129
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__ntf.parquet",
+      "sha256": "951de8951a035839eec93208423d6cc51fabe625d2f591aa4eb5bd8386de42f3",
+      "size_bytes": 3808
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/NTF.png",
+      "sha256": "616933462734715b6548cd82bbaa311abd1f61cca3acae083c98c85e3e761576",
+      "size_bytes": 51233
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__tube2.parquet",
+      "sha256": "301ff469a7980a66c917d3727c9b6b367f29aeb31c6fa0945f9705b06458c6ab",
+      "size_bytes": 729527
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__tube2.parquet",
+      "sha256": "786cb639202d70e4535eb7cd26488e00b064fdcc72e6c04929d346d9d3417a73",
+      "size_bytes": 4031
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/Tube2.png",
+      "sha256": "cc59642b4dd200e5f00a2bf0503472838f430758412267c79b14b2022a5a4c1e",
+      "size_bytes": 55725
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__tube3.parquet",
+      "sha256": "cc32fa4dde6e0c0361b5710e5d8d9bf091d4a061e361228ca54ae77200f1cf29",
+      "size_bytes": 694210
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__tube3.parquet",
+      "sha256": "abdf490df9e1f1042c509a43058ddd2485a040293bab3ed1002ea6172e98926e",
+      "size_bytes": 4020
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/Tube3.png",
+      "sha256": "a2fac507115a8d25856a003da11a79e4b3fb110656e1f3d6994e34881bf61626",
+      "size_bytes": 62359
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__tube4.parquet",
+      "sha256": "3a50ac9e5f2fdbd812e23ca0dee75ef4ae69351f4345f6e27f28bf6700d99ca6",
+      "size_bytes": 727012
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__tube4.parquet",
+      "sha256": "ad4faf90a5749894d1d3f360f8eef8115b48370181ffbf6a63e24c93c044bfc2",
+      "size_bytes": 4218
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/Tube4.png",
+      "sha256": "2f7fef8690af34bbb8bd6f6fbdcd6fa6604e70217aec7ef3a0316c80ff992ed3",
+      "size_bytes": 79069
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__tube5.parquet",
+      "sha256": "557f275217674ef5c096c32b5f8099532a0b0d08a9c706d4db57ab537d8caf6b",
+      "size_bytes": 762835
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__tube5.parquet",
+      "sha256": "9769c0e8d542689d610e7de264d45f5f0d7a1606761be40c7e3dc80221905685",
+      "size_bytes": 3823
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/Tube5.png",
+      "sha256": "9342c7a9dfa1a4ffadbfd12dd0520a332bd875c299dda0dc6e76eae4278381cb",
+      "size_bytes": 42680
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__tube6.parquet",
+      "sha256": "7bdb345385eb4e1de3210e1b722e32c737e82ba8088bb6580bb04ff4305df2b2",
+      "size_bytes": 864063
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__tube6.parquet",
+      "sha256": "c46bd54770371dc54162491aef2bb063e997775c0fb3f447f50e9d8ebf2f8c94",
+      "size_bytes": 4326
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/Tube6.png",
+      "sha256": "eae7fac96ec25504ffcf8fc463fdfe18e7183297498821eed8aa5e879096d266",
+      "size_bytes": 54556
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__tube7.parquet",
+      "sha256": "dc71f399f87d015c8de2180e271bb4b49cc6f2568165a8d92e7766ed41f419d3",
+      "size_bytes": 738989
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__tube7.parquet",
+      "sha256": "3d0b2ae3ecda623f731aebf1e386ca764ff6b5d344d6c2a26acfcd0479c89fd0",
+      "size_bytes": 4536
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/Tube7.png",
+      "sha256": "7e6ea0a0e70d55c250caea7f5fb92c3e9433c3762a80b8385fa70211e5875310",
+      "size_bytes": 81316
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/binned/exp_20260327_1__tube8.parquet",
+      "sha256": "0eeccce373149c7e2a89db7409855085f1a0097755499633b5f9fbd7b86fd862",
+      "size_bytes": 605694
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/summaries/binned/exp_20260327_1__tube8.parquet",
+      "sha256": "1a94e10c95171b37a3840c58653650c427b06788ec93cb817daf4b5ff339edad",
+      "size_bytes": 4415
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_plots/Tube8.png",
+      "sha256": "6a4d4cd596d1e2ab2625247796ec19aba01a3eeb9c5be6be26a099101bb091ac",
+      "size_bytes": 82307
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/binned_statistics.xlsx",
+      "sha256": "577d5f82e77e505cec7b57e496f5599e3aec23128d8c0370a3de5d13097a00de",
+      "size_bytes": 230794
+    }
+  ],
+  "parameters": {
+    "bin_id_column": "bin_3d",
+    "columns": [
+      "APC-A750-A_comp_logicle",
+      "PB450-A_comp_logicle",
+      "ECD-A_comp_logicle"
+    ],
+    "edge_count": 9,
+    "linear_edge_log10_maximum": 7.0,
+    "linear_edge_log10_minimum": 3.0
+  },
+  "schema_version": "1.0",
+  "stage": "binning",
+  "started_at_utc": "2026-09-27T20:55:02.300281+00:00",
+  "status": "complete",
+  "warnings": []
+}

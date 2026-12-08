@@ -1,0 +1,60 @@
+{
+  "dataset_kind": "individual_cleaned_events",
+  "point_unit": "individual_event",
+  "aggregation": "none",
+  "experiment_id": "Exp_20260327_1",
+  "biological_replicate": "1",
+  "sources": [
+    {
+      "sample_name": "NAND-A1",
+      "sample_id": "exp_20260327_1__nand_a1",
+      "condition": "NAND-A",
+      "biological_replicate": "1",
+      "file_path": "data/NAND-A1_events.parquet",
+      "events": 231447,
+      "source_file": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/preprocessed/exp_20260327_1__nand_a1.parquet",
+      "source_sha256": "07fbe916e25e8a21591766a096917c37c4baea2f3272a424e34ada4f5c27af47",
+      "output_sha256": "e4c742a13d679c4a288f62a2eae4f4ff515d85a8b1b020ce5fadc71f290ebe62"
+    },
+    {
+      "sample_name": "NAND-B1",
+      "sample_id": "exp_20260327_1__nand_b1",
+      "condition": "NAND-B",
+      "biological_replicate": "1",
+      "file_path": "data/NAND-B1_events.parquet",
+      "events": 218890,
+      "source_file": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/preprocessed/exp_20260327_1__nand_b1.parquet",
+      "source_sha256": "3b89393f145134639dfef14132347063227f8e5405e681c99a59b8af4aff8c1b",
+      "output_sha256": "4beda665c0d5a6a9e22d4c87b2a52566b5e9998cb6a34b194766019a0c5c1dd5"
+    },
+    {
+      "sample_name": "NAND-C1",
+      "sample_id": "exp_20260327_1__nand_c1",
+      "condition": "NAND-C",
+      "biological_replicate": "1",
+      "file_path": "data/NAND-C1_events.parquet",
+      "events": 254450,
+      "source_file": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/preprocessed/exp_20260327_1__nand_c1.parquet",
+      "source_sha256": "74e23b3a24b1e13e78947b1f7034b56180bef005e6b44c50d9473185a27f3c74",
+      "output_sha256": "2e4fa537136c65e05e7aa5b325c909e17e826f5b9d67f49f5ee2d380eaa709b3"
+    },
+    {
+      "sample_name": "NAND-D1",
+      "sample_id": "exp_20260327_1__nand_d1",
+      "condition": "NAND-D",
+      "biological_replicate": "1",
+      "file_path": "data/NAND-D1_events.parquet",
+      "events": 239389,
+      "source_file": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/events/preprocessed/exp_20260327_1__nand_d1.parquet",
+      "source_sha256": "a0193bd2f85db6d3c041c1aea72c9ff74a287e5e95b7a15f67fb9802de64bd01",
+      "output_sha256": "e7d749269f80c889a654de63e79398e62186584777a8128ab8342d2fb3eb12ee"
+    }
+  ],
+  "scale_source": "<DATA_ROOT>/Fig.4/Csy4_CasE NAND gate/Exp_20260327_1/notebook_analysis/gating/logicle_parameters.json",
+  "scale_sha256": "d230acdf31905f7f3fb704fd55b862d7ec6266ee090875b4ac9eb0bc48e280f9",
+  "replicate_assignment_source": "cleaned_analysis/optional_heatmap_visualization/data/expression_sources/sample_response_summaries.parquet",
+  "replicate_assignment_sha256": "8a756355e853de1672b7f3b9e09d5390d37ed32abb3713d63aa3841c32377d6a",
+  "formatting_source": "cleaned_analysis/optional_heatmap_visualization/sample_list.xlsx",
+  "formatting_source_sha256": "aa22eeb7cc4079625840d3097637da479b90a23ae2c5b4496ac65736f711cf95",
+  "processing": "Copy all standardized compensated event values and stable event identities from replicate 1. Add condition and biological-replicate metadata from saved sample summaries. No averaging or bin-center coordinates."
+}

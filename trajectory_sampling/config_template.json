@@ -1,0 +1,66 @@
+{
+  "name": "Describe the figure or comparison this config builds",
+  "note": "Free text. Say which marker is which, what the mechanism is, and why the source and calibration settings are what they are. Copy this file, fill in the roots, delete what you do not use.",
+
+  "source": "heatmap_inputs",
+  "edge_count": 17,
+
+  "numerator": "PB450-A",
+  "denominator": "APC-A750-A",
+  "response": "FITC-A",
+  "direction": "reference_over_sample",
+
+  "min_depth": 100,
+  "max_cv": 0.15,
+  "calibrate": false,
+
+  "ratio_step": 0.25,
+  "dose_step": 0.5,
+  "min_cells": 20,
+  "min_profile_cells": 150,
+  "reference_dose_bin": 9,
+  "percentile_band": [0, 100],
+  "positivity_multiplier": 1.0,
+  "untransfected": "controls_ntf",
+
+  "systems": [
+    {
+      "name": "First system",
+      "root": "/path/to/Exp_YYYYMMDD_1",
+      "contrast_group": "name_from_metadata_comparisons_csv",
+      "inputs": "heatmap_inputs",
+      "control": "controls_tube5",
+      "max_decade": 6.25,
+      "colour": "#1b9e77",
+      "defines_ratio": true
+    },
+    {
+      "name": "Second system",
+      "root": "/path/to/another/Exp_YYYYMMDD_1",
+      "contrast_group": "another_contrast_group",
+      "inputs": "heatmap_inputs",
+      "control": "controls_tube5",
+      "max_decade": 6.25,
+      "colour": "#d95f02",
+      "defines_ratio": true
+    }
+  ],
+
+  "panel": {
+    "figsize": [10.6, 4.1],
+    "yscale": "linear",
+    "bar_span": 0.78,
+    "scatter_system": "First system",
+    "scatter_file": "notebook_analysis/events/preprocessed/<sample_id>.parquet",
+    "scatter_points": 25000,
+    "axis_floor": -1500.0,
+    "axis_top": 1000000.0,
+    "tick_decades": [3, 4, 5, 6],
+    "log_axis_range": [398.1, 1000000.0],
+    "x_label": "denominator marker, channel",
+    "y_label": "numerator marker, channel",
+    "bar_xlabel": "numerator : denominator trajectory",
+    "bar_ylabel": "peak fold change on that trajectory",
+    "caption_lead": "One sentence naming the system, used to open the generated caption."
+  }
+}
