@@ -63,7 +63,7 @@ from two_colour_calibration import (
 
 DEFAULTS = {
     "response": "FITC-A",
-    "direction": "reference_over_sample",   # suppression; flip for activation
+    "direction": None,                      # None = each pair's effect_direction
     "ratio_step": 0.25,
     "dose_step": 0.5,
     "min_cells": 20,
@@ -201,6 +201,9 @@ def replicate_profiles(system: dict, config: dict, offset: float):
     scale = logicle_scale(root, config["response"])
 
     comparisons = pd.read_csv(root / "metadata" / "comparisons.csv")
+    if "resolution_status" in comparisons:
+        comparisons = comparisons[comparisons.resolution_status.fillna("").astype(str)
+                                  .str.strip().str.casefold() == "resolved"]
     comparisons = comparisons[comparisons.contrast_group == system["contrast_group"]]
     if comparisons.empty:
         raise SystemExit(f"{root.name}: no comparisons with contrast_group "
@@ -222,7 +225,19 @@ def replicate_profiles(system: dict, config: dict, offset: float):
                 for f in (experiment, control))
             window = (float(lo), float(hi))
 
-        table = binned_fold_change(experiment, control, config, offset, scale)
+        pair_config = config
+        if config.get("direction") is None:
+            # read the direction from the run, as the pipeline does
+            kind = str(row.effect_direction).strip().casefold()
+            if kind not in ("activation", "suppression"):
+                raise SystemExit(f"{root.name}: effect_direction {row.effect_direction!r} "
+                                 "is neither activation nor suppression")
+            pair_config = {**config, "direction": "sample_over_reference" if kind == "activation"
+                           else "reference_over_sample"}
+        elif config["direction"] in ("activation", "suppression"):
+            pair_config = {**config, "direction": "sample_over_reference"
+                           if config["direction"] == "activation" else "reference_over_sample"}
+        table = binned_fold_change(experiment, control, pair_config, offset, scale)
         if table.empty or table.rb.nunique() < 5:
             continue
         p, ref = profile(table, config)

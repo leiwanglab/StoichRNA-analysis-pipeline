@@ -19,7 +19,7 @@ trajectory value can always be traced back to a bin of a rendered panel.
 
 Two estimators are provided, because the published figures do not use the same one:
 
-  paired  (default; METHODS section 5, Figure 2)
+  paired  (default; the Figure 2 estimator)
           Each bin's value is the geometric mean of the per-replicate paired fold
           changes the pipeline already wrote, i.e. 2 ** mean(log2 fold change) --
           exactly what the heatmap draws. A bin counts only when every biological

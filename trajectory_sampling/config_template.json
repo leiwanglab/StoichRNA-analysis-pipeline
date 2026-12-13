@@ -1,18 +1,22 @@
 {
-  "name": "Describe the figure or comparison this config builds",
-  "note": "Free text. Say which marker is which, what the mechanism is, and why the source and calibration settings are what they are. Copy this file, fill in the roots, delete what you do not use.",
-
-  "source": "heatmap_inputs",
-  "edge_count": 17,
+  "name": "Describe the comparison this config builds",
+  "note": "Free text. Say which marker is which, the mechanism, and why calibration is on or off. Copy this file, fill in the roots and contrast groups (describe_run lists them), delete the systems you do not use. README.md documents every key.",
 
   "numerator": "PB450-A",
   "denominator": "APC-A750-A",
   "response": "FITC-A",
-  "direction": "reference_over_sample",
 
+  "edge_count": null,
   "min_depth": 100,
   "max_cv": 0.15,
+  "detection_limit": null,
+  "untransfected": "controls_ntf",
+  "direction": null,
   "calibrate": false,
+
+  "slice_channel": null,
+  "slice_bin": null,
+  "slice_edge_count": null,
 
   "ratio_step": 0.25,
   "dose_step": 0.5,
@@ -21,46 +25,37 @@
   "reference_dose_bin": 9,
   "percentile_band": [0, 100],
   "positivity_multiplier": 1.0,
-  "untransfected": "controls_ntf",
 
   "systems": [
     {
-      "name": "First system",
+      "name": "System A",
       "root": "/path/to/Exp_YYYYMMDD_1",
-      "contrast_group": "name_from_metadata_comparisons_csv",
-      "inputs": "heatmap_inputs",
-      "control": "controls_tube5",
+      "contrast_group": "contrast_group_from_describe_run",
       "max_decade": 6.25,
-      "colour": "#1b9e77",
-      "defines_ratio": true
+      "colour": "#5b8fc9",
+      "defines_ratio": true,
+      "control": "controls_tube5"
     },
     {
-      "name": "Second system",
+      "name": "System B",
       "root": "/path/to/another/Exp_YYYYMMDD_1",
       "contrast_group": "another_contrast_group",
-      "inputs": "heatmap_inputs",
-      "control": "controls_tube5",
       "max_decade": 6.25,
-      "colour": "#d95f02",
-      "defines_ratio": true
+      "colour": "#9b8ac4",
+      "defines_ratio": true,
+      "control": "controls_tube5"
     }
   ],
 
   "panel": {
-    "figsize": [10.6, 4.1],
-    "yscale": "linear",
-    "bar_span": 0.78,
-    "scatter_system": "First system",
-    "scatter_file": "notebook_analysis/events/preprocessed/<sample_id>.parquet",
-    "scatter_points": 25000,
-    "axis_floor": -1500.0,
-    "axis_top": 1000000.0,
-    "tick_decades": [3, 4, 5, 6],
-    "log_axis_range": [398.1, 1000000.0],
-    "x_label": "denominator marker, channel",
-    "y_label": "numerator marker, channel",
-    "bar_xlabel": "numerator : denominator trajectory",
-    "bar_ylabel": "peak fold change on that trajectory",
-    "caption_lead": "One sentence naming the system, used to open the generated caption."
+    "scatter": true,
+    "scatter_system": "System A",
+    "scatter_x": "numerator",
+    "numerator_label": "numerator marker (a.u.)",
+    "denominator_label": "denominator marker (a.u.)",
+    "bar_tick_prefix": "",
+    "bar_xlabel": "numerator : denominator",
+    "bar_ylabel": "Fold change",
+    "yscale": "linear"
   }
 }
